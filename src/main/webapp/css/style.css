@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+h2 {
+    text-align: center;
+    color: #006064;
+}
+table {
+    border-collapse: collapse;
+    width: 70%;
+    margin: 20px auto;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: center;
+}
+th { /* CHỌN MỘT MÀU THỐNG NHẤT */
+    background-color: #e0f7fa;
+    color: #006064;
+    font-weight: bold;
+}
+button, input[type="submit"] { 
+    padding: 5px 10px;
+    background-color: #0097a7;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 0.95em;
+}
+button:hover, input[type="submit"]:hover {
+    background-color: #007c91;
+}
+.actions {
+    width: 70%;
+    margin: 20px auto;
+    text-align: right;
+}
+.actions p {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}

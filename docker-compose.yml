@@ -1,0 +1,13 @@
+services:
+  ch07-cart-app:
+    build: .
+    container_name: ch07cart_container
+    ports:
+      - "8080:8080" # Hoặc cổng bạn muốn, ví dụ "8000:8080"
+    restart: unless-stopped
+    
+    # --- THÊM PHẦN NÀY VÀO ---
+    volumes:
+      # Ánh xạ thư mục build 'target/ch07cart-1.0.0' trên máy bạn 
+      # vào thư mục '/usr/local/tomcat/webapps/ROOT' trong container.
+      - ./target/ch07cart-1.0.0:/usr/local/tomcat/webapps/ROOT
